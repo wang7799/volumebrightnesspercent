@@ -1,0 +1,11 @@
+Package: com.axs.volumebrightnesspercent
+Name: 音量亮度百分比显示
+Version: 5.2.0
+Architecture: iphoneos-arm
+Description: 音量亮度百分比显示
+Maintainer: Axs
+Author: Axs
+Section: Axs-Tweaks
+Depends: mobilesubstrate, preferenceloader
+Icon: https://axs66.github.io/pro/icon/volumebrightnesspercent.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/volumebrightnesspercent/js.json
